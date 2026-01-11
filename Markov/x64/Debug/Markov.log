@@ -1,0 +1,4 @@
+﻿  Markov.cpp
+C:\Users\Melika\Desktop\Markov Project\Markov\Markov.cpp(64,27): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Melika\Desktop\Markov Project\Markov\Markov.cpp(117,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Markov.vcxproj -> C:\Users\Melika\Desktop\Markov Project\x64\Debug\Markov.exe
